@@ -1,26 +1,26 @@
 class Texomy < Formula
   desc "Extract typed JSON from text with Texomy specs"
   homepage "https://texomy.com"
-  version "1.0.0-rc.12"
+  version "1.0.0-rc.13"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/Texomy/texomy-releases/releases/download/v1.0.0-rc.12/texomy-macos-arm64.tar.gz"
-      sha256 "1e192f72685906b5fc84a666168c8707bc9f7a4c496c4f4f758cfbf10accd801"
+      url "https://github.com/Texomy/texomy-releases/releases/download/v1.0.0-rc.13/texomy-macos-arm64.tar.gz"
+      sha256 "eb34e1ca597515f191daec5f5e4bff9d9d115bc478e7e2ec2ccf499261ffef93"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Texomy/texomy-releases/releases/download/v1.0.0-rc.12/texomy-linux-x64.tar.gz"
-      sha256 "ec6836ee9e4940b2f2766f72543277422504a2c468eee300a12635a9ae6241f6"
+      url "https://github.com/Texomy/texomy-releases/releases/download/v1.0.0-rc.13/texomy-linux-x64.tar.gz"
+      sha256 "afee6019f9d1bec4dd2948a3e223116ff80d828a31f2ec7d4f2f10a8634429de"
     end
 
     on_arm do
-      url "https://github.com/Texomy/texomy-releases/releases/download/v1.0.0-rc.12/texomy-linux-arm64.tar.gz"
-      sha256 "f7f72daa8f9a164e21f324484d55cfd64636a8a5374f0f94357290e0679dda37"
+      url "https://github.com/Texomy/texomy-releases/releases/download/v1.0.0-rc.13/texomy-linux-arm64.tar.gz"
+      sha256 "368e55e74ad5b34d6611cfa1f8cce86aa16612ac15abdb1424b16c0811b82785"
     end
   end
 
